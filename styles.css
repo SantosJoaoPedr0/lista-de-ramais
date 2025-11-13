@@ -1,0 +1,172 @@
+/* Definições gerais */
+body {
+    background-color: #1A2635; /* Fundo Principal: Azul Quase Preto */
+    color: #FFFFFF; /* Texto Geral: Branco */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    border: 3px solid #6688AA; /* Borda Suave */
+    border-radius: 20px;
+    padding: 30px;
+    background-color: #2A3B50; /* Fundo do Painel: Azul Escuro */
+}
+
+/* Header e Botão de Adicionar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 1.5em;
+    padding: 10px 20px;
+    border: 1px solid #6688AA; /* Borda do Título */
+    border-radius: 5px;
+    color: #FFFFFF; 
+    font-weight: 700; 
+}
+
+#abrir-modal {
+    background-color: #ff321f; /* Botão de Adicionar: Vermelho Vibrante */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Container dos Ramais (Display Flex para organizar os blocos) */
+#lista-ramais-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: flex-start;
+}
+
+/* Estilo do Botão/Bloco de Ramal */
+.ramal-bloco {
+    background-color: #4D709D; /* Bloco: Azul Médio Suave */
+    color: #FFFFFF; 
+    padding: 10px 20px; 
+    width: calc(25% - 15px); 
+    height: 80px;
+    border: none; 
+    border-radius: 12px; 
+    text-align: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.2s;
+    position: relative; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); 
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ramal-bloco:hover {
+    background-color: #6688AA; /* Cor de hover mais clara e suave */
+}
+
+.nome-setor {
+    font-weight: bold;
+    font-size: 0.9em; 
+    display: block;
+    line-height: 1.2; 
+}
+
+.numero-ramal {
+    font-size: 1.2em; 
+    display: block;
+    margin-top: 2px; 
+}
+
+/* Estilo do Botão de Excluir (o "x") */
+.botao-excluir {
+    position: absolute; 
+    top: 3px; 
+    right: 3px; 
+    background-color: #ff321f; /* Vermelho Vibrante */
+    color: white;
+    border: none;
+    border-radius: 50%; 
+    width: 18px; 
+    height: 18px; 
+    line-height: 1;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: bold;
+    opacity: 0.9; 
+    transition: opacity 0.2s;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+
+.botao-excluir:hover {
+    opacity: 1; 
+}
+
+
+/* Modal (Formulário) */
+.modal-oculto {
+    display: none; 
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    /* Fundo do modal com transparência escura */
+    background-color: rgba(0, 0, 0, 0.7); 
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-visivel {
+    display: flex; 
+}
+
+.modal-conteudo {
+    background-color: #2A3B50; /* Fundo do modal: Igual ao painel */
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: #FFFFFF; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-conteudo input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #6688AA; 
+    background-color: #1A2635; /* Fundo do input: Azul mais escuro que o painel */
+    color: #FFFFFF; 
+}
+
+.modal-conteudo button {
+    background-color: #4D709D; /* Botões de ação em Azul Suave */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.modal-conteudo button:hover {
+    background-color: #ff321f; /* Hover dos botões em Vermelho */
+}

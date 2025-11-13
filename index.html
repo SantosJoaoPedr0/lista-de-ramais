@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Ramais</title>
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LISTA DE RAMAL</h1>
+            <button id="abrir-modal">Adicionar Ramal</button>
+        </header>
+
+        <main id="lista-ramais-container">
+            </main>
+        
+        <div id="modal-adicionar" class="modal-oculto">
+            <div class="modal-conteudo">
+                <h2>Adicionar Novo Ramal</h2>
+                <input type="text" id="input-nome" placeholder="Nome do Setor/Pessoa" required>
+                <input type="text" id="input-ramal" placeholder="Ramal (ex: 3005)" required>
+                <button id="salvar-ramal">Salvar</button>
+                <button id="fechar-modal">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
